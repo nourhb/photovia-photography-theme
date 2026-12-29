@@ -2,6 +2,14 @@
 
 A gallery-first Full Site Editing (block) theme for photographers: weddings, portraits, editorial and commercial shoots.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Theme preview render from the theme templates, patterns and styles. Photo placeholders stand in for the demo images, which are not included in this repository.
+
 ## Design
 
 - Pure black (`#0a0a0a`) canvas + warm amber (`#f59e0b`) accent
